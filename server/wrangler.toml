@@ -1,0 +1,9 @@
+name = "caloriecheck-proxy"
+main = "worker.js"
+compatibility_date = "2026-01-01"
+
+[vars]
+# Used when the primary model keeps returning 503. Must be a vision-capable model your key can access.
+FALLBACK_MODEL = "gemini-2.5-flash"
+# Only needed if you ship the web build; leave empty for native-only apps.
+ALLOWED_ORIGIN = ""
